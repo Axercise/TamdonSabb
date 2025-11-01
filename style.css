@@ -1,0 +1,136 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+header{
+    background-color: rgb(9, 146, 226);
+    align-items: center;    
+    padding: 20px;
+    color: rgb(0, 102, 255);
+    display:flex;
+    font-weight: bold;
+    font-style: italic;
+}
+header .logo{
+    font-size: x-large;
+}
+
+header a{
+    text-decoration:none;
+    color: rgb(0, 0, 0);
+}
+nav ul{
+    list-style: none;
+    display: flex;
+}
+nav ul li{
+    margin:0 15px;
+}
+nav ul li a{
+    text-decoration:none;
+    font-weight: bold;
+    color: white;
+}
+nav ul li a:hover{
+    color: rgb(0, 0, 0);
+}
+.showmenu {
+    border: black solid 2px;
+    border-collapse:collapse;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    
+}
+.showmenu th{
+    border: black solid 2px;
+    padding: 30px;
+}
+.showmenu td{
+    border: black solid 2px;
+    padding: 30px;
+}
+.createmenu {
+    width:30%;
+    margin: 50px auto;
+    padding:20px;
+    border:1px solid black;
+    
+}
+.createmenu label{
+    display:block;
+}
+.description textarea{
+    width: 50%;
+    height: 80px;
+    
+}
+.newmenusubmit{
+    display: block;
+    margin: 15px auto;
+}
+.cart{
+    text-align: center;
+    border: black solid 2px;
+    border-collapse:collapse;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.cart th{
+    border: black solid 2px;
+    padding: 30px;
+}
+.cart td{
+    border: black solid 2px;
+    padding: 30px;
+}
+.pending{
+    text-align: center;
+    border: black solid 2px;
+    border-collapse:collapse;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.pending th{
+    border: black solid 2px;
+    padding: 30px;
+}
+.pending td{
+    border: black solid 2px;
+    padding: 30px;
+}
+.history{
+    text-align: center;
+    border: black solid 2px;
+    border-collapse:collapse;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.history th{
+    border: black solid 2px;
+    padding: 30px;
+}
+.history td{
+    border: black solid 2px;
+    padding: 30px;
+}
+.moreinfo{
+    text-align: center;
+    border: black solid 2px;
+    border-collapse:collapse;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.moreinfo th{
+    border: black solid 2px;
+    padding: 30px;
+}
+.moreinfo td{
+    border: black solid 2px;
+    padding: 30px;
+}
